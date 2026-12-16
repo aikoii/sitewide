@@ -212,6 +212,5 @@ site:
           title: Help Center
           path: help-center
           default: true
-          draft: true
           content:
             directory: ./help-center-1/help-center
