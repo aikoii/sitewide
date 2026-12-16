@@ -1,0 +1,204 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Eridian
+  structure:
+    - type: section
+      key: section-10
+      title: Eridian
+      path: home
+      description: ""
+      default: true
+      children:
+        - type: space
+          key: space-10
+          title: New title here
+          path: eridian
+          default: true
+          content:
+            directory: ./home/eridian
+            language: en
+        - type: space
+          key: space-11
+          title: My new SPACE
+          path: english
+          content:
+            directory: ./home/english
+    - type: section
+      key: section-3
+      title: Product Docs
+      path: product-docs
+      condition: visitor.claims.unsigned.isAdvanced === true
+      children:
+        - type: space
+          key: space-3
+          title: Product Docs
+          path: product-docs
+          default: true
+          content:
+            directory: ./product-docs
+    - type: section-group
+      key: section-group-1
+      title: Group 2
+      children:
+        - type: section
+          key: section-4
+          title: API Reference
+          path: api-reference
+          children:
+            - type: space
+              key: space-4
+              title: API Reference
+              path: api-reference
+              default: true
+              content:
+                directory: ./api-reference
+        - type: section
+          key: section-5
+          title: Landing Page
+          path: landing-page-2
+          children:
+            - type: space
+              key: space-5
+              title: Landing Page
+              path: landing-page
+              default: true
+              content:
+                directory: ./landing-page-2/landing-page
+        - type: section
+          key: section-13
+          title: Copy of Landing Page
+          path: copy-of-landing-page
+          children:
+            - type: space
+              key: space-16
+              title: Copy of Landing Page
+              path: copy-of-landing-page
+              default: true
+              draft: true
+              content:
+                directory: ./copy-of-landing-page
+    - type: section
+      key: section-6
+      title: Help Center
+      path: help-center
+      children:
+        - type: space
+          key: space-6
+          title: Help Center
+          path: help-center
+          default: true
+          content:
+            directory: ./help-center
+    - type: section-group
+      key: section-group-2
+      title: Group 3
+      children: []
+    - type: section
+      key: section-7
+      title: Tom Froese
+      path: tom-froese
+      children:
+        - type: space
+          key: space-7
+          title: Tom Froese
+          path: tom-froese
+          default: true
+          content:
+            directory: ./tom-froese
+    - type: section
+      key: section-2
+      title: Landing Page
+      path: landing-page-1
+      children:
+        - type: space
+          key: space-2
+          title: GROUP C
+          path: landing-page
+          default: true
+          content:
+            directory: ./landing-page-1/landing-page
+    - type: section
+      key: section-1
+      title: Landing Page
+      path: landing-page
+      icon: dog
+      children:
+        - type: space
+          key: space-1
+          title: "GROUP B "
+          path: landing-page
+          default: true
+          content:
+            directory: ./landing-page
+    - type: section-group
+      key: section-group-3
+      title: Group 4
+      children: []
+    - type: section
+      key: section-8
+      title: Landing
+      path: import-md
+      description: ""
+      children:
+        - type: space
+          key: space-8
+          title: Landing
+          path: import-md
+          default: true
+          content:
+            directory: ./import-md
+    - type: section
+      key: section-9
+      title: Copy & Paste from other spaces
+      path: copy-and-paste-from-other-spaces
+      children:
+        - type: space
+          key: space-9
+          title: Copy & Paste from other spaces
+          path: copy-and-paste-from-other-spaces
+          default: true
+          content:
+            directory: ./copy-and-paste-from-other-spaces
+    - type: section-group
+      key: section-group-4
+      title: vroup 6
+      children: []
+    - type: section
+      key: section-11
+      title: German
+      path: german
+      children:
+        - type: space
+          key: space-12
+          title: German
+          path: german
+          default: true
+          content:
+            directory: ./german
+            language: de
+        - type: space
+          key: space-15
+          title: Untitled
+          path: untitled
+          draft: true
+          content:
+            directory: ./german/untitled
+    - type: section
+      key: section-12
+      title: Japanese
+      path: japanese
+      children:
+        - type: space
+          key: space-13
+          title: Japanese
+          path: japanese
+          default: true
+          content:
+            directory: ./japanese
+        - type: space
+          key: space-14
+          title: Chinese
+          path: chinese
+          content:
+            directory: ./japanese/chinese
+            language: zh
